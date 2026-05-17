@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="review-location">Sector 50, Noida</div>
             <div class="review-stars">★★★★★</div>
-            <p class="review-body">"Architects Incorporate handled our residential elevation drawings with incredible precision. Their team coordinated with NOIDA Authority approvals seamlessly. Highly professional and detail-oriented."</p>
+            <p class="review-body">"Space Style By Heena handled our residential elevation drawings with incredible precision. Their team coordinated with NOIDA Authority approvals seamlessly. Highly professional and detail-oriented."</p>
           </div>
           <div class="review-card">
             <div class="review-top">
@@ -141,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="review-location">Sector 62, Noida</div>
             <div class="review-stars">★★★★★</div>
-            <p class="review-body">"I worked with Architects Incorporate on my dream villa. From planning to authority approval, every step was handled with care. Couldn't recommend them more."</p>
+            <p class="review-body">"I worked with Space Style By Heena on my dream villa. From planning to authority approval, every step was handled with care. Couldn't recommend them more."</p>
           </div>
           <div class="review-card">
             <div class="review-top">
@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="review-location">Sector 76, Noida</div>
             <div class="review-stars">★★★★★</div>
-            <p class="review-body">"Architects Incorporate designed and delivered the working drawings for our café. The bespoke detailing and authority documentation made everything smooth from planning to execution."</p>
+            <p class="review-body">"Space Style By Heena designed and delivered the working drawings for our café. The bespoke detailing and authority documentation made everything smooth from planning to execution."</p>
           </div>
   `;
   
